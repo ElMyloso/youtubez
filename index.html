@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube</title>
+  <style>
+        .parent {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        gap: 8px;
+        }
+
+        body {
+            background-color: rgb(48, 48, 48);
+        }
+
+        .div1 {
+        grid-column: 1 / -1;
+        background-color: lightblue;
+        }
+
+        .div2 {
+        grid-column: span 2;
+        grid-row: 2 / span 9;
+        background-color: lightcoral;
+        }
+
+        .videos {
+        grid-column: 3 / -1;
+        display: grid;
+        gap: 8px;
+        grid-template-columns: repeat(3, 1fr); 
+        }
+
+        .videos section {
+        min-height: 150px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        }
+
+        .div6 { background-color: lightgreen; }
+        .div7 { background-color: lightpink; }
+        .div8 { background-color: lightyellow; }
+        .div9 { background-color: lightseagreen; }
+        .div10 { background-color: lightsalmon; }
+        .div11 { background-color: lightskyblue; }
+        .div12 { background-color: lightsteelblue; }
+        .div13 { background-color: lightgoldenrodyellow; }
+        .div14 { background-color: lightgray; }
+
+    
+
+    
+    @media (max-width: 599px) {
+      .div2 {
+        display: none;
+      }
+      .videos {
+        grid-column: 1 / -1;
+        grid-template-columns: 1fr;
+      }
+    }
+
+    
+    @media (min-width: 600px) and (max-width: 799px) {
+      .div2 {
+        display: none;
+      }
+      .videos {
+        grid-column: 1 / -1;
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    
+    @media (min-width: 800px) and (max-width: 1055px) {
+      .div2 {
+        display: block;
+        grid-column: span 2;
+        grid-row: auto;
+      }
+      .videos {
+        grid-column: 3 / -1;
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1056px) and (max-width: 1311px) {
+      .videos {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    
+    @media (min-width: 1312px) {
+      .videos {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="parent">
+    <header class="div1">
+      <h2>Div1 - Header</h2>
+    </header>
+
+    <nav class="div2">
+      <h2>MENU</h2>
+    </nav>
+
+    
+    <main class="videos">
+      <section class="div6">Ver</section>
+      <section class="div7">Ver</section>
+      <section class="div8">Ver</section>
+      <section class="div9">Ver</section>
+      <section class="div10">Ver</section>
+      <section class="div11">Ver</section>
+      <section class="div12">Ver</section>
+      <section class="div13">Ver</section>
+      <section class="div14">Ver</section>
+    </main>
+  </div>
+</body>
+
+</html>
